@@ -2,6 +2,8 @@
 
 [English](https://github.com/guitar-girl-resuscitation/.github/blob/main/profile/README.md) · 简体中文
 
+**[项目主页](https://guitar-girl.xuetao.host/)**
+
 > Welcome home, Lily!
 
 这是一个由粉丝制作的 **《吉他少女》回忆版**。原本的服务已经结束，但我们希望那个小小的房间、音乐、故事，还有莉莉与 Navi，仍然是一个随时可以回来的地方。
