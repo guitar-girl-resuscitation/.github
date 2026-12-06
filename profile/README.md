@@ -2,6 +2,8 @@
 
 English · [简体中文](https://github.com/guitar-girl-resuscitation/.github/blob/main/profile/README.zh-CN.md)
 
+**[Project Website](https://guitar-girl.xuetao.host/)**
+
 > Welcome home, Lily!
 
 A fan-made memorial edition of **Guitar Girl**, created so that its little room, music, stories, Lily and Navi can remain a place to come back to after the original service has ended.
