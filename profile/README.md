@@ -63,9 +63,11 @@ Import replaces the current database; export anything you want to keep first. Ol
 
 ## Getting started
 
-The current patching target is a specifically verified **Guitar Girl 8.0.0 XAPK, Android ARM64**. A matching version number alone is not enough; the exact source hash and splits are checked.
+1. Choose an original **Guitar Girl 8.0.0 XAPK** you’re entitled to use. The [Web Patcher](https://ggm-patcher.xuetao.host/) checks the file and its components before patching. You can also [host the Patcher yourself](https://github.com/guitar-girl-resuscitation/guitar-girl-memorial-patcher#for-players).
+2. Leave the architecture set to **Standard · Automatic** and click **Build memorial edition**. The standard APK supports both ARMv7 and ARM64.
+3. Download the **single APK**, open it on your Android device and follow the installation prompts. No separate installer is needed.
 
-Use a trusted patcher deployment or self-host the [Web/CLI Patcher](https://github.com/guitar-girl-resuscitation/guitar-girl-memorial-patcher#for-players), supplying an original package you are entitled to use. Install the resulting XAPK with a compatible split installer, then start the memorial build.
+**Updating?** Export your saves first. Use the same Patcher site and install the new APK over the existing app without uninstalling it.
 
 **The public repositories and Releases do not include the original game or a prepatched game package.** Releases contain our server, client integration and packaging tools. The resulting game package contains original resources and is not covered by our code license.
 

@@ -63,9 +63,11 @@ CH1 非默认服装统一为 30% 增益，非默认吉他统一为 20%；CH2 使
 
 ## 怎么开始？
 
-当前补丁仅支持经过准确校验的 **Guitar Girl 8.0.0 XAPK、Android ARM64**。版本号相同并不足够，还需要匹配原包哈希及 split。
+1. 打开[网页补丁工具](https://ggm-patcher.xuetao.host/)，选择你有权使用的 **Guitar Girl 8.0.0 原版 XAPK**。工具会校验原包及其分包。你也可以[自行部署 Patcher](https://github.com/guitar-girl-resuscitation/guitar-girl-memorial-patcher/blob/main/README.zh-CN.md)。
+2. 输出架构保留默认的「**标准 · 自动选择**」，点击「制作纪念版」。标准版同时支持 ARMv7 和 ARM64。
+3. 下载生成的**单个 APK 文件**，在 Android 设备上直接打开，按系统提示安装即可，无需额外的安装器。
 
-使用可信的补丁网站，或自行部署 [Web / CLI Patcher](https://github.com/guitar-girl-resuscitation/guitar-girl-memorial-patcher/blob/main/README.zh-CN.md)，并提供你有权使用的原始安装包。生成后，用支持 split 的安装器安装输出 XAPK，即可启动回忆版。
+**更新时**，建议先导出存档，再用同一站点制作新版 APK，直接覆盖安装。请勿先卸载旧版。
 
 **公开仓库和 Release 不提供原游戏或已经修改好的游戏包。** Release 包含我们自己的服务端、客户端集成及打包工具；生成的游戏包含原版资源，不属于项目代码许可的范围。
 
