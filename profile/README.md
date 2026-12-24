@@ -1,4 +1,5 @@
 # Guitar Girl Fan Memorial Build
+Published by AirisuTek
 
 English · [简体中文](https://github.com/guitar-girl-resuscitation/.github/blob/main/profile/README.zh-CN.md)
 
