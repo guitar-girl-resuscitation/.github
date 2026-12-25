@@ -3,7 +3,7 @@ Published by AirisuTek
 
 English · [简体中文](https://github.com/guitar-girl-resuscitation/.github/blob/main/profile/README.zh-CN.md)
 
-**[Project Website](https://guitar-girl.xuetao.host/)**
+**[Project Website](https://guitar-girl.xuetao.host/)** · [Terms of Service](https://github.com/guitar-girl-resuscitation/.github/blob/main/TERMS.md) · [Privacy Policy](https://github.com/guitar-girl-resuscitation/.github/blob/main/PRIVACY.md)
 
 > Welcome home, Lily!
 

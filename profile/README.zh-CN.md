@@ -2,7 +2,7 @@
 
 [English](https://github.com/guitar-girl-resuscitation/.github/blob/main/profile/README.md) · 简体中文
 
-**[项目主页](https://guitar-girl.xuetao.host/)**
+**[项目主页](https://guitar-girl.xuetao.host/)** · [服务条款（英文）](https://github.com/guitar-girl-resuscitation/.github/blob/main/TERMS.md) · [隐私政策（英文）](https://github.com/guitar-girl-resuscitation/.github/blob/main/PRIVACY.md)
 
 > Welcome home, Lily!
 
